@@ -36,7 +36,7 @@
     "msw": "^2.10.2",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.30.1",
-    "vite": "^6.3.5",
+    "vite": "^6.4.6",
     "vitest": "^5.1.0"
   },
   "description": "Weather dashboard for any city: current conditions, 24-hour chart, 7-day forecast. React + TypeScript, Open-Meteo, no API key.",
